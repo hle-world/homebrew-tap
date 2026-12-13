@@ -3,8 +3,8 @@ class HleClient < Formula
 
   desc "HomeLab Everywhere — Expose homelab services with built-in SSO"
   homepage "https://hle.world"
-  url "https://files.pythonhosted.org/packages/dc/23/5a85f38fd9d657dab62680161dc0548aa377484f19aef6042b8ec1a1e7e1/hle_client-2612.4.tar.gz"
-  sha256 "a26ba7a115f6f15eb29d47675d9fb63cdb6cffff537b2994a9530f910a8f9a5f"
+  url "https://files.pythonhosted.org/packages/f3/40/afe38d49bf3394827cc089699af5a6724df1c389ef1234a742ade97b103f/hle_client-2612.5.tar.gz"
+  sha256 "edeb80d0c721c966104920dec9bf32d437a7114425f9dd9e60c8244f7aa8bb5f"
   license "MIT"
 
   depends_on "python@3.13"
@@ -37,8 +37,8 @@ class HleClient < Formula
     sha256 "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
   end
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
   resource "typing-extensions" do
     url "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz"
