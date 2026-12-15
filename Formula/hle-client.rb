@@ -3,8 +3,8 @@ class HleClient < Formula
 
   desc "HomeLab Everywhere — Expose homelab services with built-in SSO"
   homepage "https://hle.world"
-  url "https://files.pythonhosted.org/packages/f3/40/afe38d49bf3394827cc089699af5a6724df1c389ef1234a742ade97b103f/hle_client-2612.5.tar.gz"
-  sha256 "edeb80d0c721c966104920dec9bf32d437a7114425f9dd9e60c8244f7aa8bb5f"
+  url "https://files.pythonhosted.org/packages/e6/3c/d6ef8066bdaeb66b0b86746280e3b59cc415ba92f7ef9bfc50fb204f25d5/hle_client-2612.6.tar.gz"
+  sha256 "ef02ef98e4f851481673e0dedc57be155b0cbaf2282ac849e63dbfb2aab2eed8"
   license "MIT"
 
   depends_on "python@3.13"
